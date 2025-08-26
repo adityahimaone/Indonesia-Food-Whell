@@ -18,7 +18,13 @@ const initialFoods: FoodItem[] = [
   { id: 7, name: "Bakso", color: "#98D8C8" },
   { id: 8, name: "Mie Ayam", color: "#F7DC6F" },
   { id: 9, name: "Pecel Lele", color: "#BB8FCE" },
-  { id: 10, name: "Soto Betawi", color: "#85C1E9" },
+  { id: 10, name: "Bebek", color: "#85C1E9" },
+  { id: 11, name: "Vietnam Roll", color: "#F7DC6F" },
+  { id: 12, name: "Salad", color: "#F8BBD9" },
+  { id: 13, name: "Ayam Bakar", color: "#F7DC6F" },
+  { id: 14, name: "Ayam Goreng", color: "#96CEB4" },
+  { id: 15, name: "Sate Taichan", color: "#FF6B6B" },
+  { id: 16, name: "Ikan", color: "#B8E6B8" },
 ];
 
 const colorOptions = [
